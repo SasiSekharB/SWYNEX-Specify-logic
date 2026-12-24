@@ -1,5 +1,0 @@
-test_id,test_case,reset,enable,in_a,in_b,expected,observed,pass_fail,evidence
-T01,Reset priority,1,1,1,1,0,NOT_RECORDED,NOT_RECORDED,03_waveform.png
-T02,Enable disabled,0,0,1,1,0,NOT_RECORDED,NOT_RECORDED,03_waveform.png
-T03,AND operation with both inputs HIGH,0,1,1,1,1,NOT_RECORDED,NOT_RECORDED,03_waveform.png
-T04,AND operation with one input LOW,0,1,0,1,0,NOT_RECORDED,NOT_RECORDED,03_waveform.png
